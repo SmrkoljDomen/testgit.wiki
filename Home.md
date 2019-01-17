@@ -1,5 +1,5 @@
 ##  Dobrodošli na repozitoriju "Načrtovanje spletne strani"
-### Skupni repozitoriji in sledenje napakam.
+### Skupni repozitoriji in sledenje napakam
 Preko platforma GitHub bomo izrazili potek dela na naši
 spletni strani, za trgovino/ prodajalno ki razvija slike
 katere ljudje prispevajo z trdega diska.
