@@ -1,1 +1,1 @@
-C - Novak Grafične storitve
+Novak Grafične storitve [Najboljše mesto za ugodne, ter času prijazne grafične potrebe]
