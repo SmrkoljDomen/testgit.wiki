@@ -1,2 +1,2 @@
-##  Dobrodosli na repozitoriju "Načrtovanje spletne strani"
+##  Dobrodošli na repozitoriju "Načrtovanje spletne strani"
 ### To je KIDS gituhb vaja.
