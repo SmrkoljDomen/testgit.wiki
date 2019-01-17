@@ -1,2 +1,2 @@
-# Dobrodosli na repozitoriju "NACRTOVANJE SPLETNE STRANI"
-## To je KIDS gituhb vaja.
+##  Dobrodosli na repozitoriju "NACRTOVANJE SPLETNE STRANI"
+### To je KIDS gituhb vaja.
