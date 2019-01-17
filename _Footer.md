@@ -1,1 +1,1 @@
-Spletna stran - Novak Grafične storitve [Najboljše mesto za ugodne, ter času prijazne grafične potrebe] Issue Tracker
+Novak Grafične storitve [Najboljše mesto za ugodne, ter času prijazne grafične potrebe] Issue Tracker
